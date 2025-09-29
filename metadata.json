@@ -1,0 +1,5 @@
+{
+  "name": "Gemini テキスト読み上げ (gemini-2.5-flash-native-audio-preview-09-2025)",
+  "description": "Google Gemini Live APIを使用してテキストを音声に変換する最小限のReactアプリケーション。テキストを入力すると、AIが読み上げた音声を聞くことができます。",
+  "requestFramePermissions": []
+}
